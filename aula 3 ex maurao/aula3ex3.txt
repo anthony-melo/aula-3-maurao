@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+void main() {
+
+   float nota;
+    printf("digite a sua nota: ");
+    scanf("%f", &nota);
+      
+    if (nota>=9){
+         printf("párabens, a sua nota é A");
+        return;
+    }
+    if (nota>=8){
+         printf("parabens, a sua nota é: B");
+        return;
+    }
+    if (nota>=7){
+        printf("parabens, a sua nota é: C");
+        return;
+    }
+    if (nota>= 6){
+        printf("parabens, a sua nota é: D");
+        return;
+    }
+    if (nota < 6){
+        printf("sua nota é: D");}
+    }
+    

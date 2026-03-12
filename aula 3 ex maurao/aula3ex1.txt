@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+void main() {
+
+    // exercicio 1 maurao
+    
+    int x;
+    int y;
+    printf("digite o primeiro valor: ");
+    scanf("%d", &x);
+    printf("digite o segundo valor: ");
+    scanf("%d", &y);
+    if (x==y) {
+     printf("os valores sao iguais");
+    }
+    if (x!=y) {
+     printf("os valores sao diferentes");
+    }
+}

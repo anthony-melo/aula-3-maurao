@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+void main() {
+
+   float nota;
+    printf("digite a sua nota");
+    scanf("%.1f", &nota);
+    if (nota >= 6){
+        printf("aprovado!");}
+    if (nota<6){
+        printf("reprovado!");}
+    }
+        
